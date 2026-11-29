@@ -32,13 +32,13 @@
           <nav>
             <ul>
               <li><a href="o-nas.html">O nás</a></li>
-              <li><a href="">Ako to funguje</a></li>
-              <li><a href="">Cenník</a></li>
-              <li><a href="">Recenzie</a></li>
-              <li><a href="">Kontakt</a></li>
+              <li><a href="ako-to-funguje.html">Ako to funguje</a></li>
+              <li><a href="cennik.html">Cenník</a></li>
+              <li><a href="galeria.html">Galéria</a></li>
+              <li><a href="kontakt.html">Kontakt</a></li>
             </ul>
           </nav>
-          <a class="btn">Objednať Teraz</a>
+          <a href="#form"class="btn">Objednať Teraz</a>
         </div>
       </section>
       <div class="header-line"></div>
@@ -145,41 +145,13 @@
             <span class="galeria-name">Daisy</span>
         </div>
     </div>
-    </section>
-    <section class="how-it-works" id="ako-to-funguje">
-      <div class="how-it-works-title">
-        <span class="section-kicker">od fotografie k portrétu</span>
-        <h2>Ako to funguje?</h2>
-        <p>Z pár jednoduchých krokov vznikne spomienka, ktorú si vystavíš doma.</p>
-      </div>
-      <div class="how-it-works-description">
-        <article class="step-card step-card--photo">
-          <span class="step-number">01</span>
-          <div class="step-illustration"><img src="assets/images/camera.png" alt=""></div>
-          <h3>Pošli fotografiu</h3>
-          <p>Vyber jasnú fotku, na ktorej dobre vidno tvár a jedinečný výraz tvojho maznáčika.</p>
-        </article>
-        <article class="step-card step-card--drawing">
-          <span class="step-number">02</span>
-          <div class="step-illustration"><img src="assets/images/pencil2.png" alt=""></div>
-          <h3>Vyber si portrét</h3>
-          <p>Vo formulári zvoľ veľkosť a prevedenie. Ak si nebudeš istá, poradíme ti.</p>
-        </article>
-        <article class="step-card step-card--delivery">
-          <span class="step-number">03</span>
-          <div class="step-illustration"><img src="assets/images/krabica.png" alt=""></div>
-          <h3>Portrét príde k tebe</h3>
-          <p>Hotovú kresbu starostlivo zabalím a pošlem pripravenú na zarámovanie.</p>
-        </article>
-      </div>   
-    </section>
-    <section class="form-wrapper" id="kontakt">
+   
+    <section class="form-wrapper" id="form">
       <div class="form-intro">
         <h2>Objednaj si portrét</h2>
         <p>Vyplň formulár a do 24 hodín sa ti ozvem s potvrdením a ďalšími informáciami.</p>
-        <div class="form-note">
-          <img src="assets/images/pencil2.png" alt="">
-          <span>Každý portrét kreslím ručne podľa tvojej fotografie.</span>
+        <div class="form-image">
+          <img src="assets/images/velapsvo.jpg" alt="">
         </div>
       </div>
       <form class="form-grid" action="">
@@ -192,8 +164,14 @@
           <input type="email" name="customer-email" id="customer-email" placeholder="tvoj@email.sk" autocomplete="email" required>
         </div>
         <div class="form-field">
-          <label for="customer-pet">Meno maznáčika</label>
-          <input type="text" name="customer-pet" id="customer-pet" placeholder="Napríklad Bubinko" required>
+          <label for="customer-size">Veľkosť kresby</label>
+          <select id="customer-size" name="customer-size" required>
+          <option value="">-- Zvoľ možnosť --</option>
+          <option value="A5">A5-polovica kancelárskeho papiera</option>
+          <option value="A4">A4-kancelársky papier</option>
+          <option value="A3">A3-dvakrát ako kancelársky papier</option>
+          <option value="vlastna">Vlastná</option>
+        </select>
         </div>
         <div class="form-field">
           <label for="customer-telephone">Telefónne číslo</label>
@@ -209,8 +187,13 @@
           </label>
         </div>
         <div class="form-field form-field--full">
-          <label for="customer-special-request">Poznámka pre Nikolu <span>(nepovinné)</span></label>
+          <label for="customer-special-request">Poznámka pre Nikolu (kľudne mi napíš meno tvojho maznáčika)<span>(nepovinné)</span></label>
           <textarea name="customer-special-request" id="customer-special-request" placeholder="Napíš mi niečo o svojom maznáčikovi alebo o tom, ako si portrét predstavuješ."></textarea>
+        </div>
+        <div class="form-field form-field--full form-privacy">
+          <label for="customer-privacy">Súhlas so spracovaním osobných údajov</label>
+          <input type="checkbox" name="customer-privacy" id="customer-privacy" required>
+          <span>Prečítal/a som si a súhlasím s <a href="">Ochrana osobných údajov a Obchodné podmienky</a></span>
         </div>
         <div class="form-field form-field--full form-submit">
           <button class="button-27" type="submit">Odoslať dopyt <span aria-hidden="true">→</span></button>
@@ -241,8 +224,7 @@
             </div>
             <div class="footer-pomoc">
               <span>POMOC</span>
-              <a href="">Ochrana súkromia</a>
-              <a href="">Podmienky</a>
+              <a href="">Právne informácie</a>
               <a href="">Časté otázky</a>
             </div>
             <div class="footer-kontakt">
@@ -252,6 +234,11 @@
             </div>
           </div>
       </section>
+      <div class="footer-line"></div>
+          <div class="footer-copyright">
+            <p>©copyright 2026 Nicole Drawing. Všetky práva vyhradené.</p>
+            <p>Ručne kreslené na Slovensku s láskou k zvieratám.</p>
+          </div>
     </footer>
   </body>
 </html>
