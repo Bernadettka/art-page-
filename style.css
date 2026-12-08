@@ -91,6 +91,7 @@ header{
     padding: 10px 20px;
     border-radius: 20px;
     color: white;
+    text-decoration: none;
     transition: 0.3s;
     cursor: pointer;
 }
