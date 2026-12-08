@@ -319,7 +319,7 @@ header{
 .how-it-works-title h2,
 .form-intro h2 {
     margin-top: .5rem;
-    color: var(--color-heading);
+    color: var(--color-primary);
     font-family: var(--font-heading);
     font-size: clamp(5.2rem, 5vw, 6.5rem);
     line-height: 1;
@@ -1125,12 +1125,13 @@ footer{
     display: grid;
     grid-template-columns: 54px 1fr;
     align-items: start;
-    gap: 1rem;
+    gap: 1.7rem;
+    align-items: center;
 }
 
 .how-step-icon {
-    width: 42px;
-    height: 42px;
+    width: 80px;
+    height: 80px;
     margin-top: .25rem;
     object-fit: contain;
 }
