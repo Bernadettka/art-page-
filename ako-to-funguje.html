@@ -1,110 +1,190 @@
- <!DOCTYPE html>
- <html lang="en">
- <head>
+<!DOCTYPE html>
+<html lang="sk">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ako si objednať ručne kreslený portrét psíka a odpovede na časté otázky.">
+  <title>Nikol Draws – Ako to funguje</title>
   <link href="style.css" rel="stylesheet">
-  <title>Nikol Draws ako to funguje</title>
- </head>
- <body>
+</head>
+<body>
   <header>
-      <section class="header-wrapper">
-        <div class="header-logo">
-          <img
-            class="image-paws"
-            src="assets/images/—Pngtree—colored paw dog paw_7184596.png"
-            alt="dogs paws"
-          />
-          <span>Nikol Draws</span>
-        </div>
-        <div class="header-container">
-          <nav>
-            <ul>
-              <li><a href="index.html">Domov</a></li>
-              <li><a href="o-nas.html">O nás</a></li>
-              <li><a href="cennik.html">Cenník</a></li>
-              <li><a href="galeria.html">Galéria</a></li>
-              <li><a href="#kontakt">Kontakt</a></li>
-            </ul>
-          </nav>
-          <a href="index.html#form"class="btn">Objednať Teraz</a>
-        </div>
-      </section>
-      <div class="header-line"></div>
-    </header>
+  <section class="header-wrapper">
+    <div class="header-logo">
+      <img
+        class="image-paws"
+        src="assets/images/—Pngtree—colored paw dog paw_7184596.png"
+        alt="Psie labky"
+      >
+      <span>Nikol Draws</span>
+    </div>
+
+    <div class="header-container">
+      <input
+        type="checkbox"
+        id="menu-toggle"
+        class="menu-toggle"
+        aria-controls="main-nav"
+      >
+
+      <label class="hamburger" for="menu-toggle">
+        <span class="visually-hidden">Otvoriť navigáciu</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav id="main-nav" aria-label="Hlavná navigácia">
+        <ul>
+          <li><a href="index.html">Domov</a></li>
+          <li><a href="o-nas.html">O nás</a></li>
+          <li><a href="ako-to-funguje.html">Ako to funguje</a></li>
+          <li><a href="cennik.html">Cenník</a></li>
+          <li><a href="galeria.html">Galéria</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+          <li class="mobile-order-link">
+            <a href="index.html#form">Objednať teraz</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="index.html#form" class="btn desktop-order-link">
+        Objednať teraz
+      </a>
+    </div>
+  </section>
+
+  <div class="header-line"></div>
+</header>
+
+  <main class="how-faq-layout">
     <section class="how-it-works" id="ako-to-funguje">
-  <div class="how-it-works-title">
-    <h2>Ako to funguje?</h2>
-    <p>Z pár jednoduchých krokov vznikne spomienka, ktorú si vystavíš doma.</p>
-  </div>
-
-  <div class="how-it-works-list">
-    <article class="how-step">
-      <img src="assets/images/camera.png" alt="" class="how-step-icon">
-      <div>
-        <h3>Pošli fotografiu</h3>
-        <p>Vyber jasnú fotku, na ktorej dobre vidno tvár a jedinečný výraz tvojho maznáčika.</p>
+      <div class="how-it-works-title">
+        <h2>Ako to funguje?</h2>
+        <p>Z pár jednoduchých krokov vznikne spomienka, ktorú si vystavíš doma.</p>
       </div>
-    </article>
 
-    <article class="how-step">
-      <img src="assets/images/pencil2.png" alt="" class="how-step-icon">
-      <div>
-        <h3>Vyber si portrét</h3>
-        <p>Vo formulári zvoľ veľkosť a prevedenie. Ak si nebudeš istá, poradíme ti.</p>
-      </div>
-    </article>
-
-    <article class="how-step">
-      <img src="assets/images/krabica.png" alt="" class="how-step-icon">
-      <div>
-        <h3>Portrét príde k tebe</h3>
-        <p>Hotovú kresbu starostlivo zabalím a pošlem pripravenú na zarámovanie.</p>
-      </div>
-    </article>
-  </div>
-</section>
-<footer>
-      <section class="footer-wrapper">
-        <div class="footer-heading">
-          <div class="footer-logo">
-            <span>Nicole Drawing</span>
-            <img src="assets/images/—Pngtree—colored paw dog paw_7184596.png" alt="">
+      <div class="how-it-works-list">
+        <article class="how-step">
+          <img src="assets/images/camera.png" alt="" class="how-step-icon">
+          <div>
+            <h3>Pošli fotografiu</h3>
+            <p>Vyber jasnú fotku, na ktorej dobre vidno tvár a výraz tvojho maznáčika.</p>
           </div>
-          <p>Premieňame milovaných maznáčikov na nadčasové umelecké diela. Každý portrét je ručne kreslený s láskou a doručený s úsmevom.</p>
-          <div class="footer-socials">
-            <a href="https://www.facebook.com/profile.php?id=61579148860896"><img src="assets/images/facebook.png" alt=""></a>
-            <a href="https://www.instagram.com/nikoldraws_/"><img src="assets/images/instagram.png" alt=""></a>
-            <a href="https://www.tiktok.com/"><img src="assets/images/tiktoklogo.png" alt=""></a>
+        </article>
+
+        <article class="how-step">
+          <img src="assets/images/pencil2.png" alt="" class="how-step-icon">
+          <div>
+            <h3>Vyber si portrét</h3>
+            <p>Vo formulári zvoľ veľkosť a prevedenie. Ak si nebudeš istá, poradíme ti.</p>
           </div>
+        </article>
+
+        <article class="how-step">
+          <img src="assets/images/krabica.png" alt="" class="how-step-icon">
+          <div>
+            <h3>Portrét príde k tebe</h3>
+            <p>Hotovú kresbu starostlivo zabalím a pošlem pripravenú na zarámovanie.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- kreatívny bod -->
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Časté otázky</h2>
+
+      <details>
+        <summary>Akú fotografiu mám poslať?</summary>
+        <p>
+          Najlepšie poslúži ostrá a dobre osvetlená fotografia,
+          na ktorej je psík jasne viditeľný.
+        </p>
+      </details>
+
+      <details>
+        <summary>Aké veľkosti portrétov ponúkate?</summary>
+        <p>
+          Vybrať si môžeš veľkosť A5, A4 alebo A3. Inú veľkosť
+          môžeme dohodnúť individuálne.
+        </p>
+      </details>
+
+      <details>
+        <summary>Ako si objednám portrét?</summary>
+        <p>
+          Vyplň
+          <a href="index.html#form">objednávkový formulár</a>,
+          vyber veľkosť portrétu a prilož fotografiu psíka.
+        </p>
+      </details>
+
+      <details>
+        <summary>Kedy bude portrét hotový?</summary>
+        <p>
+          Predpokladaný termín vyhotovenia ti potvrdím e-mailom
+          pri objednávke.
+        </p>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    <section class="footer-wrapper">
+      <div class="footer-heading">
+        <div class="footer-logo">
+          <span>Nicole Drawing</span>
+          <img src="assets/images/—Pngtree—colored paw dog paw_7184596.png" alt="">
         </div>
-        <div class="footer-info-bar">
-          <div class="footer-navigacia">
-            <span>NAVIGÁCIA</span>
-              <a href="o-nas.html">O mne</a>
-              <a href="ako-to-funguje.html">Ako to funguje</a>
-              <a href="cennik.html">Cenník</a>
-              <a href="galeria.html">Galéria</a>
-            </div>
-            <div class="footer-pomoc">
-              <span>INFORMÁCIE</span>
-              <a href="pravne-informacie.html#pravne-informacie">Právne informácie</a>
-              <a href="pravne-informacie.html#obchodne-podmienky">Obchodné podmienky</a>
-            </div>
-              <div class="footer-kontakt" id="kontakt">
-              <span>KONTAKT</span>
-              <a href="mailto:konovaa.nikol@gmail.com">konovaa.nikol@gmail.com</a>
-              <a href="tel:+421904409404">+421 904 409 404</a>
-            </div>
-          </div>
-      </section>
-      <div class="footer-line"></div>
-          <div class="footer-copyright">
-            <p>© copyright 2026 Nicol Draws. Všetky práva vyhradené.</p>
-            <p>Ručne kreslené na Slovensku s láskou k zvieratám.</p>
-          </div>
-    </footer>
- </body>
- </html>
- </section>
-    
+
+        <p>
+          Premieňame milovaných maznáčikov na nadčasové umelecké diela.
+          Každý portrét je ručne kreslený s láskou a doručený s úsmevom.
+        </p>
+
+        <div class="footer-socials">
+          <a href="https://www.facebook.com/profile.php?id=61579148860896">
+            <img src="assets/images/facebook.png" alt="Facebook">
+          </a>
+          <a href="https://www.instagram.com/nikoldraws_/">
+            <img src="assets/images/instagram.png" alt="Instagram">
+          </a>
+          <a href="https://www.tiktok.com/">
+            <img src="assets/images/tiktoklogo.png" alt="TikTok">
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-info-bar">
+        <div class="footer-navigacia">
+          <span>NAVIGÁCIA</span>
+          <a href="o-nas.html">O mne</a>
+          <a href="ako-to-funguje.html">Ako to funguje</a>
+          <a href="cennik.html">Cenník</a>
+          <a href="galeria.html">Galéria</a>
+        </div>
+
+        <div class="footer-pomoc">
+          <span>INFORMÁCIE</span>
+          <a href="pravne-informacie.html#pravne-informacie">Právne informácie</a>
+          <a href="pravne-informacie.html#obchodne-podmienky">Obchodné podmienky</a>
+        </div>
+
+        <div class="footer-kontakt" id="kontakt">
+          <span>KONTAKT</span>
+          <a href="mailto:konovaa.nikol@gmail.com">konovaa.nikol@gmail.com</a>
+          <a href="tel:+421904409404">+421 904 409 404</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="footer-line"></div>
+
+    <div class="footer-copyright">
+      <p>© copyright 2026 Nicol Draws. Všetky práva vyhradené.</p>
+      <p>Ručne kreslené na Slovensku s láskou k zvieratám.</p>
+    </div>
+  </footer>
+</body>
+</html>
