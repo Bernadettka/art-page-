@@ -20,7 +20,19 @@
           <span>Nikol Draws</span>
         </div>
         <div class="header-container">
-          <nav>
+          <input
+            type="checkbox"
+            id="menu-toggle"
+            class="menu-toggle"
+            aria-controls="main-nav"
+          >
+          <label class="hamburger" for="menu-toggle">
+            <span class="visually-hidden">Otvoriť navigáciu</span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+          <nav id="main-nav" aria-label="Hlavná navigácia">
             <ul>
               <li><a href="index.html">Domov</a></li>
               <li><a href="o-nas.html">O nás</a></li>
@@ -28,15 +40,20 @@
               <li><a href="cennik.html">Cenník</a></li>
               <li><a href="galeria.html">Galéria</a></li>
               <li><a href="#kontakt">Kontakt</a></li>
+              <li class="mobile-order-link">
+                <a href="index.html#form">Objednať teraz</a>
+              </li>
             </ul>
           </nav>
-          <a href="index.html#form"class="btn">Objednať Teraz</a>
+          <a href="index.html#form" class="btn desktop-order-link">Objednať Teraz</a>
         </div>
       </section>
       <div class="header-line"></div>
     </header>
-    <p>Ďakujeme za objednávku (meno)!</p>
-    <p>Slečna Nikolka na vašej kresbe už onedlho pracuje!</p>
+    <main class="thank-you-message">
+      <p>Ďakujeme za objednávku (meno)!</p>
+      <p>Slečna Nikolka na vašej kresbe už onedlho pracuje!</p>
+    </main>
     <footer>
       <section class="footer-wrapper">
         <div class="footer-heading">
@@ -77,5 +94,5 @@
             <p>Ručne kreslené na Slovensku s láskou k zvieratám.</p>
           </div>
     </footer>
-    </body>
-    </html>
+  </body>
+</html>
