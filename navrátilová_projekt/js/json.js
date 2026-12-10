@@ -1,10 +1,41 @@
+const form = document.querySelector(".form-grid");
+
+if (form) {
+  const nameInput = document.getElementById("customer-name");
+  const emailInput = document.getElementById("customer-email");
+  const photoInput = document.getElementById("customer-photo");
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    nameInput.value = nameInput.value.trim();
+    emailInput.value = emailInput.value.trim();
+
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    const photo = photoInput.files[0];
+    const allowedType = ["image/jpeg", "image/png"].includes(photo.type);
+    const maxSize = 10 * 1024 * 1024;
+
+    if (!allowedType || photo.size > maxSize) {
+      alert("Vyber JPG alebo PNG fotografiu do 10 MB.");
+      return;
+    }
+
+    window.location.href = "thank-you.html";
+  });
+}
+
 const galleryImages = [
-  { src: "assets/images/kresba1.jpg", name: "Hauko" },
-  { src: "assets/images/kresba2.jpg", name: "Bella" },
-  { src: "assets/images/kresba3.jpg", name: "Max" },
-  { src: "assets/images/kresba4.jpg", name: "Luna" },
-  { src: "assets/images/kresba5.jpg", name: "Charlie" },
-  { src: "assets/images/kresba6.jpg", name: "Daisy" },
+  { src: "images/kresba1.jpg", name: "Hauko" },
+  { src: "images/kresba2.jpg", name: "Bella" },
+  { src: "images/kresba3.jpg", name: "Max" },
+  { src: "images/kresba4.jpg", name: "Luna" },
+  { src: "images/kresba5.jpg", name: "Charlie" },
+  { src: "images/kresba6.jpg", name: "Daisy" },
 ];
 
 const gallery = document.getElementById("home-gallery");

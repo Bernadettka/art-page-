@@ -127,7 +127,7 @@ header{
 }
 
 .hero-bg{
-    background-image: url("assets/images/drawedpaw3.png");
+    background-image: url("../images/drawedpaw3.png");
     background-repeat: no-repeat;
     background-position: left top;
     background-size: 55% auto;
@@ -341,7 +341,7 @@ label{
     gap: clamp(2rem, 5vw, 5rem);
     padding: 6rem var(--page-padding-inline);
     background-color: var(--color-bg-alt);
-    background-image: url("assets/images/drawedpaw4.png");
+    background-image: url("../images/drawedpaw4.png");
     background-repeat: no-repeat;
     background-position:0 8rem ;
     background-size: 45% auto;
