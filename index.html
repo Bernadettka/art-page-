@@ -108,62 +108,17 @@
         <span>Každý portrét je jedinečný, vytvorený s láskou podľa osobnosti vášho
           maznáčika</span>
       </div>
-        <div class="galeria-grid">
-
-        <div class="galeria-item">
-            <img
-                src="assets/images/kresba1.jpg"
-                alt="Portrét psa"
-                class="grid-item-galeria"
-            >
-            <span class="galeria-name">Hauko</span>
+      <div class="galeria-carousel" role="region" aria-label="Galéria portrétov">
+        <button class="carousel-arrow carousel-prev" type="button" aria-label="Predchádzajúce portréty">
+          <span aria-hidden="true">&lsaquo;</span>
+        </button>
+        <div class="galeria-carousel-viewport">
+          <div class="galeria-grid" id="home-gallery" aria-live="polite"></div>
         </div>
-
-        <div class="galeria-item">
-            <img
-                src="assets/images/kresba2.jpg"
-                alt="Portrét psa"
-                class="grid-item-galeria"
-            >
-            <span class="galeria-name">Bella</span>
-        </div>
-
-        <div class="galeria-item">
-            <img
-                src="assets/images/kresba3.jpg"
-                alt="Portrét psa"
-                class="grid-item-galeria"
-            >
-            <span class="galeria-name">Max</span>
-        </div>
-
-        <div class="galeria-item">
-            <img
-                src="assets/images/kresba4.jpg"
-                alt="Portrét psa"
-                class="grid-item-galeria"
-            >
-            <span class="galeria-name">Luna</span>
-        </div>
-
-        <div class="galeria-item">
-            <img
-                src="assets/images/kresba5.jpg"
-                alt="Portrét psa"
-                class="grid-item-galeria"
-            >
-            <span class="galeria-name">Charlie</span>
-        </div>
-
-        <div class="galeria-item">
-            <img
-                src="assets/images/kresba6.jpg"
-                alt="Portrét psa"
-                class="grid-item-galeria"
-            >
-            <span class="galeria-name">Daisy</span>
-        </div>
-    </div>
+        <button class="carousel-arrow carousel-next" type="button" aria-label="Ďalšie portréty">
+          <span aria-hidden="true">&rsaquo;</span>
+        </button>
+      </div>
     </section>
     
     <section class="form-wrapper" id="form">
@@ -261,5 +216,6 @@
             <p>Ručne kreslené na Slovensku s láskou k zvieratám.</p>
           </div>
     </footer>
+    <script src="jaavscript/json.js" defer></script>
   </body>
 </html>
