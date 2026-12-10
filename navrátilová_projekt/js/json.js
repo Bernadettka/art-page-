@@ -77,3 +77,5 @@ if (gallery) {
   window.addEventListener("resize", updateButtons);
   updateButtons();
 }
+
+
