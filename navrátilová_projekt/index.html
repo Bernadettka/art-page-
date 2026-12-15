@@ -1,10 +1,12 @@
 <!doctype html>
 <html lang="sk">
   <head>
+    <!-- Základné nastavenia stránky a pripojenie štýlov. -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/style.css" />
     <title>Nikol Draws</title>
+    <!-- Písmo DM Sans, Caveat a Lora sa načítavajú z Google Fonts. -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,9 +20,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
   </head>
   <body>
+    <!-- HLAVIČKA: logo, mobilné menu a hlavná navigácia. -->
     <header>
   <section class="header-wrapper">
     <div class="header-logo">
+      <!-- Logo a názov webu. -->
       <img
         class="image-paws"
         src="images/—Pngtree—colored paw dog paw_7184596.png"
@@ -30,6 +34,7 @@
     </div>
 
     <div class="header-container">
+      <!-- Skryté prepínanie menu pre mobilné zobrazenie. -->
       <input
         type="checkbox"
         id="menu-toggle"
@@ -44,6 +49,7 @@
         <span></span>
       </label>
 
+      <!-- Odkazy na jednotlivé podstránky a kontaktnú sekciu. -->
       <nav id="main-nav" aria-label="Hlavná navigácia">
         <ul>
           <li><a href="index.html">Domov</a></li>
@@ -64,11 +70,14 @@
     </div>
   </section>
 
+  <!-- Spodná oranžová čiara hlavičky. -->
   <div class="header-line"></div>
 </header>
+    <!-- HLAVNÁ SEKCIA: krátky úvod a porovnanie fotografie s portrétom. -->
     <div class="hero-bg">
       <section class="hero">
         <div class="hero-container-left">
+          <!-- Hlavný nadpis a text ponuky. -->
           <div>
             <h2>Ručne Kreslené</h2>
             <h1>Psie Portréty</h1>
@@ -81,10 +90,11 @@
           </span>
           <div class="hero-btns">
             <a class="objednaj-btn" href="">Objednaj Si Portrét</a>
-            <a class="galeria-btn" href="#galeria" href="">Galéria Portrétov</a>
+            <a class="galeria-btn" href="#galeria" href="galeria.html">Galéria Portrétov</a>
           </div>
         </div>
         <div class="hero-container-right">
+          <!-- Ukážka pôvodnej fotografie a hotového kresleného portrétu. -->
           <div class="grid-item-hero">
             <img src="images/hauko4.jpg" alt="Fotografia psíka" />
             <span class="tvoja-fotka">Tvoja Fotka</span>
@@ -96,6 +106,7 @@
         </div>
       </section>
     </div>
+    <!-- GALÉRIA: nadpis, krátky popis a obrázkové portfólio. -->
     <section class="galeria-bg" id="galeria">
       <div class="galeria-container">
         <div class="galeria-heading">
@@ -121,6 +132,7 @@
       </div>
     </section>
     
+    <!-- OBJEDNÁVKOVÝ FORMULÁR: údaje zákazníka, fotografiu a poznámku. -->
     <section class="form-wrapper" id="form">
       <div class="form-intro">
         <h2>Objednaj si portrét</h2>
@@ -130,6 +142,7 @@
         </div>
       </div>
       <form class="form-grid" action="">
+        <!-- Kontaktné údaje zákazníka. -->
         <div class="form-field">
           <label for="customer-name">Meno a priezvisko</label>
           <input type="text" autocomplete="name" name="customer-name" id="customer-name" placeholder="Napríklad Viktória Gardošíková" autocomplete="name" required>
@@ -152,6 +165,7 @@
           <label for="customer-telephone">Telefónne číslo</label>
           <input type="tel" autocomplete="tel" maxlength="100" name="customer-telephone" id="customer-telephone" autocomplete="tel" placeholder="+421 900 000 000" required>
         </div>
+        <!-- Výber fotografie maznáčika zo zariadenia. -->
         <div class="form-field form-field--full">
           <label for="customer-photo">Fotografia maznáčika</label>
           <input class="file-input" type="file" id="customer-photo" name="customer-photo" accept=".jpg,.jpeg,.png" required>
@@ -161,14 +175,16 @@
             <span class="upload-hint">JPG alebo PNG, maximálne 10 MB</span>
           </label>
         </div>
+        <!-- Voliteľná poznámka a konkrétne želania k portrétu. -->
         <div class="form-field form-field--full">
           <label for="customer-special-request">Poznámka pre Nikolu (kľudne mi napíš meno tvojho maznáčika)<span>(nepovinné)</span></label>
           <textarea name="customer-special-request" id="customer-special-request" placeholder="Napíš mi niečo o svojom maznáčikovi alebo o tom, ako si portrét predstavuješ."></textarea>
         </div>
+        <!-- Povinný súhlas a tlačidlo na odoslanie formulára. -->
         <div class="form-field form-field--full form-privacy">
           <label for="customer-privacy">Súhlas so spracovaním osobných údajov</label>
           <input type="checkbox" name="customer-privacy" id="customer-privacy" required>
-          <span>Prečítal/a som si a súhlasím s <a href="">Ochrana osobných údajov a Obchodné podmienky</a></span>
+          <span>Prečítal/a som si a súhlasím s <a href="pravne-informacie.html">Ochrana osobných údajov a Obchodné podmienky</a></span>
         </div>
         <div class="form-field form-field--full form-submit">
           <button type="submit">Odoslať dopyt <span aria-hidden="true">→</span></button>
@@ -176,9 +192,11 @@
         </div>
       </form>
     </section>
+    <!-- PÄTIČKA: informácie o značke, sociálne siete a odkazové sekcie. -->
     <footer>
       <section class="footer-wrapper">
         <div class="footer-heading">
+          <!-- Logo a krátky opis služby v pätičke. -->
           <div class="footer-logo">
             <span>Nicole Drawing</span>
             <img src="images/—Pngtree—colored paw dog paw_7184596.png" alt="">
@@ -191,6 +209,7 @@
           </div>
         </div>
         <div class="footer-info-bar">
+          <!-- Navigácia a odkazy na právne informácie. -->
           <div class="footer-navigacia">
             <span>NAVIGÁCIA</span>
               <a href="o-nas.html">O mne</a>
@@ -210,6 +229,7 @@
             </div>
           </div>
       </section>
+      <!-- Krátky copyright pod spodnou čiarou pätičky. -->
       <div class="footer-line"></div>
           <div class="footer-copyright">
             <p>© copyright 2026 Nicol Draws. Všetky práva vyhradené.</p>
@@ -217,6 +237,7 @@
           </div>
     </footer>
     
+    <!-- Skript načíta obsah galérie a sprístupní jej interakciu. -->
     <script src="js/json.js" defer></script>
   </body>
 </html>

@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="sk">
   <head>
+    <!-- Nastavenia stránky, písma a hlavný stylesheet. -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/style.css" />
@@ -18,6 +19,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
   </head>
   <body>
+     <!-- Hlavička s logom a hlavnou navigáciou. -->
      <header>
   <section class="header-wrapper">
     <div class="header-logo">
@@ -66,6 +68,7 @@
 
   <div class="header-line"></div>
 </header>
+    <!-- Galéria hotových portrétov a ich názvy. -->
     <section class="gallery">
         <div class="gallery-intro">
             <h1>Galéria kresieb</h1>
@@ -223,7 +226,20 @@
             <span class="galeria-name">Dunčo</span>
         </div>
     </div>
+
+    <!-- kreatívny bod -->
+    <!-- Lightbox zobrazuje vybraný portrét vo väčšom okne. -->
+    <dialog class="lightbox" id="gallery-lightbox" aria-label="Zväčšený portrét">
+      <button class="lightbox-close" type="button" aria-label="Zavrieť galériu">×</button>
+      <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Predchádzajúci portrét">‹</button>
+      <figure class="lightbox-content">
+        <img class="lightbox-image" src="" alt="">
+        <figcaption class="lightbox-name"></figcaption>
+      </figure>
+      <button class="lightbox-arrow lightbox-next" type="button" aria-label="Ďalší portrét">›</button>
+    </dialog>
     </section>
+        <!-- Pätička s navigáciou, právnymi odkazmi a kontaktom. -->
         <footer>
       <section class="footer-wrapper">
         <div class="footer-heading">
@@ -264,5 +280,60 @@
             <p>Ručne kreslené na Slovensku s láskou k zvieratám.</p>
           </div>
     </footer>
+    <script>
+      // Lightbox pre galériu: kliknutie, šípky na klávesnici aj tlačidlá.
+      const galleryItems = Array.from(document.querySelectorAll(".gallery .galeria-item"));
+      const lightbox = document.getElementById("gallery-lightbox");
+      const lightboxImage = lightbox.querySelector(".lightbox-image");
+      const lightboxName = lightbox.querySelector(".lightbox-name");
+      const closeButton = lightbox.querySelector(".lightbox-close");
+      const previousButton = lightbox.querySelector(".lightbox-prev");
+      const nextButton = lightbox.querySelector(".lightbox-next");
+      let currentIndex = 0;
+
+      function showLightbox(index) {
+        currentIndex = (index + galleryItems.length) % galleryItems.length;
+        const item = galleryItems[currentIndex];
+        const image = item.querySelector("img");
+        const name = item.querySelector(".galeria-name").textContent;
+
+        lightboxImage.src = image.src;
+        lightboxImage.alt = `Zväčšený portrét psa ${name}`;
+        lightboxName.textContent = name;
+        if (!lightbox.open) {
+          lightbox.showModal();
+        }
+      }
+
+      galleryItems.forEach((item, index) => {
+        item.setAttribute("role", "button");
+        item.setAttribute("tabindex", "0");
+        item.setAttribute("aria-label", `Zväčšiť portrét ${item.querySelector(".galeria-name").textContent}`);
+
+        item.addEventListener("click", () => showLightbox(index));
+        item.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            showLightbox(index);
+          }
+        });
+      });
+
+      closeButton.addEventListener("click", () => lightbox.close());
+      previousButton.addEventListener("click", () => showLightbox(currentIndex - 1));
+      nextButton.addEventListener("click", () => showLightbox(currentIndex + 1));
+
+      lightbox.addEventListener("click", (event) => {
+        if (event.target === lightbox) {
+          lightbox.close();
+        }
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (!lightbox.open) return;
+        if (event.key === "ArrowLeft") showLightbox(currentIndex - 1);
+        if (event.key === "ArrowRight") showLightbox(currentIndex + 1);
+      });
+    </script>
     </body>
 </html>
