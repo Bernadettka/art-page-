@@ -30,12 +30,12 @@ if (form) {
 }
 
 const galleryImages = [
-  { src: "images/kresba1.jpg", name: "Hauko" },
-  { src: "images/kresba2.jpg", name: "Bella" },
-  { src: "images/kresba3.jpg", name: "Max" },
-  { src: "images/kresba4.jpg", name: "Luna" },
-  { src: "images/kresba5.jpg", name: "Charlie" },
-  { src: "images/kresba6.jpg", name: "Daisy" },
+  { src: "img/kresba1.jpg", name: "Hauko" },
+  { src: "img/kresba2.jpg", name: "Bella" },
+  { src: "img/kresba3.jpg", name: "Max" },
+  { src: "img/kresba4.jpg", name: "Luna" },
+  { src: "img/kresba5.jpg", name: "Charlie" },
+  { src: "img/kresba6.jpg", name: "Daisy" },
 ];
 
 const gallery = document.getElementById("home-gallery");
