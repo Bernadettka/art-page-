@@ -1,3 +1,4 @@
+// Overenie objednávkového formulára.
 const form = document.querySelector(".form-grid");
 
 if (form) {
@@ -17,10 +18,11 @@ if (form) {
     }
 
     const photo = photoInput.files[0];
-    const allowedType = ["image/jpeg", "image/png"].includes(photo.type);
-    const maxSize = 10 * 1024 * 1024;
+    const isJpgOrPng =
+      photo.type === "image/jpeg" || photo.type === "image/png";
+    const maxFileSize = 10 * 1024 * 1024;
 
-    if (!allowedType || photo.size > maxSize) {
+    if (!isJpgOrPng || photo.size > maxFileSize) {
       alert("Vyber JPG alebo PNG fotografiu do 10 MB.");
       return;
     }
@@ -29,6 +31,7 @@ if (form) {
   });
 }
 
+// Obrázky, ktoré sa zobrazia v galérii na úvodnej stránke.
 const galleryImages = [
   { src: "img/kresba1.jpg", name: "Hauko" },
   { src: "img/kresba2.jpg", name: "Bella" },
@@ -45,28 +48,41 @@ if (gallery) {
   const previousButton = document.querySelector(".carousel-prev");
   const nextButton = document.querySelector(".carousel-next");
 
-  galleryImages.forEach(function (image) {
-    gallery.insertAdjacentHTML(
-      "beforeend",
-      `<div class="galeria-item">
-        <img src="${image.src}" alt="Ručne kreslený portrét psa - ${image.name}" class="grid-item-galeria">
-        <span class="galeria-name">${image.name}</span>
-      </div>`
-    );
-  });
+  // Vytvorenie jednej karty galérie pre každý obrázok v zozname.
+  for (let i = 0; i < galleryImages.length; i++) {
+    const imageInfo = galleryImages[i];
+    const item = document.createElement("div");
+    const image = document.createElement("img");
+    const name = document.createElement("span");
 
+    item.className = "galeria-item";
+    image.src = imageInfo.src;
+    image.alt = "Ručne kreslený portrét psa - " + imageInfo.name;
+    image.className = "grid-item-galeria";
+    name.className = "galeria-name";
+    name.textContent = imageInfo.name;
+
+    item.appendChild(image);
+    item.appendChild(name);
+    gallery.appendChild(item);
+  }
+
+  // Zapnutie a vypnutie šípok podľa pozície v galérii.
   function updateButtons() {
     const maxScroll = viewport.scrollWidth - viewport.clientWidth;
+
     previousButton.disabled = viewport.scrollLeft <= 1;
     nextButton.disabled = viewport.scrollLeft >= maxScroll - 1;
   }
 
+  // Posunutie galérie o jednu kartu doľava alebo doprava.
   function moveCarousel(direction) {
-    const card = gallery.firstElementChild;
-    const gap = parseFloat(getComputedStyle(gallery).gap) || 0;
+    const firstCard = gallery.firstElementChild;
+    const galleryGap = parseFloat(getComputedStyle(gallery).gap) || 0;
+    const scrollDistance = firstCard.offsetWidth + galleryGap;
 
     viewport.scrollBy({
-      left: direction * (card.offsetWidth + gap),
+      left: direction * scrollDistance,
       behavior: "smooth",
     });
   }
@@ -77,5 +93,3 @@ if (gallery) {
   window.addEventListener("resize", updateButtons);
   updateButtons();
 }
-
-
